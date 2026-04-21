@@ -1,0 +1,13 @@
+{
+  "name": "testing-playground",
+  "version": "1.0.0",
+  "description": "AI agents and skills for web testing",
+  "type": "module",
+  "scripts": {
+    "example": "node examples/basic-agent.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "playwright": "^1.52.0"
+  }
+}
